@@ -9,6 +9,7 @@ Features:
 - Added an Easy mode where Sans only deals 90% of the damage of Normal mode
 
 Android Features:
-- All of the above, along with the option to toggle Touchscreen controls (for Thor/Odin/Retroid users, etc.)
+- All of the above, along with the option to toggle off Touchscreen controls (for Thor/Odin/Retroid users, etc.)
+Touch screen controls WORK, but I do not recommend them unless you really want to have a bad time.
 
 Enjoy!
