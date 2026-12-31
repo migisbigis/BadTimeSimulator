@@ -1,4 +1,4 @@
-A Windows and Android port of the Sans fight, based on San-Simulator's HTML5 version written partially in C2, then wrapped in Python to port it. 
+A Windows and Android port of the Sans fight from Undertale, based on San-Simulator's HTML5 version written partially in C2, then wrapped in Python to port it. 
 I always wanted to be able to just do a quick little fight against Sans without having to go through too much setup, so this works perfect. 
 
 Features: 
